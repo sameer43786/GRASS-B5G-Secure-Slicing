@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this software and the associated paper. Record the commit used for replication."
+title: "GRASS: Generative Risk-Adaptive Secure Slicing with ML-Guided Resource Allocation under Collusion Attacks in B5G Networks"
+type: software
+authors:
+  - family-names: Ali
+    given-names: Sameer
+    orcid: "https://orcid.org/0000-0001-9357-6639"
+  - family-names: Rifà-Pous
+    given-names: Helena
+    orcid: "https://orcid.org/0000-0003-0923-0235"
+  - family-names: Yanikomeroglu
+    given-names: Halim
+    orcid: "https://orcid.org/0000-0003-4776-9354"

@@ -1,0 +1,3 @@
+Ali Yaghoubian, BubbleRAN 2025, RAN KPI & Configuration v1, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+https://github.com/bubbleran/open-telco-datasets/tree/fa4e3333855d64474e710bc5bebf11a9ec075e0b/datasets/ran-kpi-configuration
+This package contains selected derived rate windows only. Derived rate windows (units converted, duplicates removed) shared under CC BY-SA 4.0.
